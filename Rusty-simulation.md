@@ -1,10 +1,13 @@
 First Time:
 
 DO:
+
 `sudo apt-get install ros-indigo-husky-simulator ros-indigo-husky-navigation ros-indigo-husky-gazebo ros-indigo-husky-viz`
 
 Then in your workspace:
-`git clone https://github.com/LCAS/Rusty.git`
+
+* `git clone https://github.com/LCAS/Rusty.git`
+* Compile your workspace
 
 Run:
 `rosrun rusty_simulation start_sim.sh`
