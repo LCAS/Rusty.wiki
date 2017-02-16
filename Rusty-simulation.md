@@ -6,7 +6,9 @@ DO:
 `curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add - `
 
 `sudo apt-add-repository http://lcas.lincoln.ac.uk/repos/release`
+
 `sudo apt-get update`
+
 `sudo apt-get install ros-indigo-strands-desktop`
 
 create your workspace:
