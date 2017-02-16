@@ -2,7 +2,12 @@ First Time:
 
 DO:
 
-`sudo apt-get install ros-indigo-husky-simulator ros-indigo-husky-navigation ros-indigo-husky-gazebo ros-indigo-husky-viz sudo apt-get install ros-indigo-strands-desktop`
+`sudo apt-get install ros-indigo-husky-simulator ros-indigo-husky-navigation ros-indigo-husky-gazebo ros-indigo-husky-viz`
+`curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add - `
+
+`sudo apt-add-repository http://lcas.lincoln.ac.uk/repos/release`
+`sudo apt-get update`
+`sudo apt-get install ros-indigo-strands-desktop`
 
 create your workspace:
 `mkdir -p ~/catkin_ws/src/`
