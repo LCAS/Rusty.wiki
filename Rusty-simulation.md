@@ -13,9 +13,12 @@ DO:
 * `sudo apt-get install ros-indigo-strands-desktop`
 
 create your workspace:
-`mkdir -p ~/catkin_ws/src/`
-`cd ~/catkin_ws/src/`
-`catkin_init_workspace`
+
+* `mkdir -p ~/catkin_ws/src/`
+
+* `cd ~/catkin_ws/src/`
+
+* `catkin_init_workspace`
 
 Then in your workspace:
 
